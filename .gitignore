@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+data/
+Data/
+logs/
+*.jpg
+*.png
+*.jpeg
+target/
+dbt_packages/
+logs/dbt.log
+.DS_Store
+Thumbs.db
+.vscode/
