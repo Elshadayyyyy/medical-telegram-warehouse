@@ -39,3 +39,9 @@ The platform answers business questions such as:
 - python src/yolo_detect.py
 - uvicorn api.main:app --reload
 
+## Notes
+
+- Ensure PostgreSQL (Supabase) credentials are correct for dbt transformations.
+- YOLO requires ultralytics package and compatible GPU/CPU setup.
+- Dagster multiprocess execution may create temporary directories for logs and IO.
+
